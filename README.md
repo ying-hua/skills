@@ -8,7 +8,7 @@
 | Skill | 简介 |
 | --- | --- |
 | [ae-camera-text-stops](video-skills/ae-camera-text-stops/SKILL.md) | 用 After Effects 原生摄像机制作可编辑的文字演示运镜：停住读字、快速换位，视频和光标连续播放，默认仅横屏；最终 MP4 抽帧核对后直接交付，不再打开编辑器预览。 |
-| [science-video-kit](video-skills/science-video-kit/SKILL.md) | 程序化制作中文讲解视频的 Python 工具箱：2D/GPU 画布与渲染、并行可续渲分段、音效与乐器合成、BGM 结构分析、数值质检、响度标准化压制。只提供工具，不含创意建议。 |
+| [science-video-kit](https://github.com/ying-hua/claude-science-video) | 已迁到独立仓库 [claude-science-video](https://github.com/ying-hua/claude-science-video)：程序化制作讲解视频的 Python 工具箱。 |
 | [ai-tools-video](video-skills/ai-tools-video/SKILL.md) | 为抖音「AI工具 · 一天一个超实用的网站」系列生成剪映草稿初版和封面：转写配音、看录屏、生成带片头/背景/音效/BGM、快速放大镜头、字幕的剪映草稿，并用 PPT 模板出封面。 |
 | [science-video-aesthetics](video-skills/science-video-aesthetics/SKILL.md) | 科普短视频的审美与叙事方法：把知识放进一个有场景、角色、环境生命和声音的活世界里讲，而不是白板式图解；含开场钩子、脚本结构、21 种已验证画风笔法与更多风格灵感、惊艳自检和一个完整范例。与工具无关，可搭配 science-video-kit。 |
 
@@ -56,19 +56,7 @@ Copy-Item -LiteralPath ".\skills\video-skills\ae-camera-text-stops" -Destination
 
 ## science-video-kit
 
-**使用前需提供什么**：要做的视频内容；可选 BGM 文件的本地路径、分辨率、目标文件大小。
-所有画面和声音都在本地由代码生成，skill 不附带任何素材；渲染结果和 BGM 都留在本地，不要放进本仓库。
-
-**运行环境**：Python 3.9+，需安装 `numpy`、`scipy`、`pycairo`、`opencv-python`、`Pillow`，
-以及 PATH 中的 `ffmpeg` / `ffprobe`。GPU 画面另需 `moderngl` 和支持 OpenGL 4.3 的显卡。
-字体默认使用 Windows 自带的 Noto Serif/Sans SC 和 Georgia，在 Linux/macOS 上会回退到 `fc-match`
-或常见中文字体，也可在项目中用 `vk_core.set_fonts` 指定。安装方式同上：复制**整个**
-`science-video-kit` 目录到 agent 的技能根目录。自测：
-
-```bash
-pip install numpy scipy pycairo opencv-python Pillow moderngl
-python video-skills/science-video-kit/tests/test_kit.py
-```
+已迁到独立仓库：<https://github.com/ying-hua/claude-science-video>。安装方式、运行环境和用法见那里的 README，本仓库不再保留它的副本。
 
 
 ## science-video-aesthetics
